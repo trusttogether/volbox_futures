@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers at Volbox — Virtual Assistant &amp; Laptop Buy-Back</title>
+<meta name="description" content="Volbox is hiring remote Virtual Assistants. No technical experience required. We also buy used laptops.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="brand">Volbox</p>
+    <h1>Join Us: Remote Virtual Assistant</h1>
+    <p class="lead">We're looking for friendly, motivated people to support our team remotely with everyday computer and admin tasks. No technical background required.</p>
+    <a class="btn" href="#apply">Apply now</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>About the role</h2>
+    <ul class="facts">
+      <li><strong>Position:</strong> Virtual Assistant (remote, part-time / flexible)</li>
+      <li><strong>Experience:</strong> None required. Basic computer skills are enough.</li>
+      <li><strong>Compensation:</strong> Monthly pay, discussed during the interview based on hours and responsibilities</li>
+    </ul>
+    <h3>What you'll do</h3>
+    <ul>
+      <li>Organize files, folders and documents</li>
+      <li>Manage email, calendars and scheduling</li>
+      <li>Do data entry and keep simple records up to date</li>
+      <li>Keep your own computer updated and running smoothly for work</li>
+      <li>Communicate with the team and follow up on tasks</li>
+    </ul>
+    <h3>What we're looking for</h3>
+    <ul>
+      <li>Comfortable using a computer, a web browser and email</li>
+      <li>Reliable, organized and a clear communicator</li>
+      <li>Your own computer and a stable internet connection</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Have a used laptop? Sell it to us</h2>
+    <p>Separately from the job, Volbox buys used laptops. Tell us the model and condition and we'll make you an offer. It's a one-time sale for an agreed price.</p>
+  </section>
+
+  <section class="card">
+    <h2>Who is welcome?</h2>
+    <ul class="checks">
+      <li>Veterans and military families</li>
+      <li>Individuals with disabilities</li>
+      <li>Students, freelancers and retirees</li>
+      <li>Beginners with no technical experience</li>
+      <li>Anyone looking for flexible remote work</li>
+    </ul>
+    <p class="muted">Volbox is an equal opportunity employer. Applicants must be legally authorized to work in the country where they reside.</p>
+  </section>
+
+  <section class="card" id="apply">
+    <h2>Apply / Contact us</h2>
+    <p>Fill out the form below and tell us a little about yourself. We'll get back to you by email or phone.</p>
+
+    <form id="apply-form" action="https://formspree.io/f/mgakbvdv" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New Volbox application">
+
+      <div class="grid">
+        <label>Full name *
+          <input type="text" name="full_name" autocomplete="name" required>
+        </label>
+        <label>Email *
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>Phone number *
+          <input type="tel" name="phone" autocomplete="tel" required>
+        </label>
+        <label>WhatsApp number <span class="opt">(optional)</span>
+          <input type="tel" name="whatsapp">
+        </label>
+        <label class="full">Address *
+          <input type="text" name="address" autocomplete="street-address" placeholder="Street, City, State/Region, ZIP, Country" required>
+        </label>
+        <fieldset>
+          <legend>Gender *</legend>
+          <label class="inline"><input type="radio" name="gender" value="Male" required> Male</label>
+          <label class="inline"><input type="radio" name="gender" value="Female"> Female</label>
+          <label class="inline"><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+        </fieldset>
+        <label>LinkedIn profile <span class="opt">(optional)</span>
+          <input type="url" name="linkedin" placeholder="https://linkedin.com/in/...">
+        </label>
+        <label class="full">I'm interested in *
+          <select name="interest" required>
+            <option value="">Select one</option>
+            <option>Virtual Assistant position</option>
+            <option>Selling a used laptop</option>
+            <option>Both</option>
+          </select>
+        </label>
+        <label class="full">Tell us about yourself *
+          <textarea name="message" rows="5" placeholder="Your background, availability, and (if selling) your laptop's model and condition." required></textarea>
+        </label>
+      </div>
+
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button type="submit" class="btn" id="submit-btn">Submit application</button>
+    </form>
+
+    <div id="form-success" class="success" hidden>
+      <h3>Thank you!</h3>
+      <p>Your application has been received. We'll be in touch soon.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap muted">
+  <p>Compensation is discussed individually and depends on hours and responsibilities. Laptop purchases are separate from employment and priced individually.</p>
+  <p>&copy; <span id="yr"></span> Volbox</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
